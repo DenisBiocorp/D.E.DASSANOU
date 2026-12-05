@@ -83,12 +83,12 @@ Average: **5/5** (5 point grading system)
 Genotyping, population genetics, statistical association analysis and stratification, literature review, and article writing.
 Development under R of an SNP-phenotype analysis pipeline
 |**Field**|Subjects|
-|---|---|
-|**Genomics:** |Human Genomics, Epigenomics, Neurogenetics, Pharmacogenetics, Oncogenetics, Mitochondrial Genetics, Orphan Diseases, Genome Editing  |
-|**Bioinformatics:**| Genomic Data Analysis, Artificial Intelligence, Programming, Data Analysis  |
-|**Research:**| Research Methodology, Scientific Writing, Project Management, Interdisciplinary Collaboration|  
-|**Molecular Biology:** |Cell Biology, Macromolecule Structure, Molecular Biology of the Cell, Gene Expression, Regulation Mechanisms|  
-|**Clinical Genetics:**| Medical Genetic Counseling, Personalized Medicine, Genetic Epidemiology, Ethical Considerations|
+|----------|------------|
+|**Genomics** |Human Genomics, Epigenomics, Neurogenetics, Pharmacogenetics, Oncogenetics, Mitochondrial Genetics, Orphan Diseases, Genome Editing  |
+|**Bioinformatics**| Genomic Data Analysis, Artificial Intelligence, Programming, Data Analysis|
+|**Research**| Research Methodology, Scientific Writing, Project Management, Interdisciplinary Collaboration|  
+|**Molecular Biology** |Cell Biology, Macromolecule Structure, Molecular Biology of the Cell, Gene Expression, Regulation Mechanisms|  
+|**Clinical Genetics**| Medical Genetic Counseling, Personalized Medicine, Genetic Epidemiology, Ethical Considerations|
 
 
 
