@@ -57,25 +57,33 @@ Multifactorial diseases| AI for Omics Technologies | NGS Pipelines | Structural 
 ## 👨‍🔬 Professional Experience
 
 
-**Senior Laboratory Technician (Quality Manager, Biosafety Manager)**, 
+**Senior Laboratory Technician (Quality Manager, Biosafety Manager)**,    
+
 CMS Bè-Kpota 11/2022 – 10/2024 | Lome,Togo
 - Quality assurance management (ISO 15189)
 - Development, implementation, and monitoring of biosafety and biosecurity protocols
 - Participation in meetings and professional development workshops
 
 
-**Senior Laboratory Technician (Intern)**, 
-CHU Campus 07/2022 – 11/2022 | Lome, Togo
+**Senior Laboratory Technician (Intern)**,    
+
+CHU Campus 07/2022 – 11/2022 | Lome, Togo     
+
 - Sample collection and performance of medical biology analyses
 - Participation in quality control, equipment maintenance, and calibration
 - Application of biosafety and hygiene protocols, documentation of results
 
 
-**Senior Laboratory Technician (Intern)**,
-CMS Alpha & Omega 01/2022 – 06/2022 | Lome, Togo
+**Senior Laboratory Technician (Intern)**,   
+
+CMS Alpha & Omega 01/2022 – 06/2022 | Lome, Togo       
+
 - Sample collection and performance of medical biology analyses
 - Participation in quality control, equipment maintenance, and calibration
 - Application of biosafety and hygiene protocols, documentation of results
+
+
+
 ---
 
 ## 🎓 Education
