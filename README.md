@@ -1,6 +1,6 @@
 ![From clinical biology to computational genomics: I ask the same questions, with new tools. Data quality is my first commitment](/image/illustration.png)
 
-**`Master's student in Genomics and Bioinformatics | Clinical Biologist | Genomic Data Analyst`**
+**`Master's student in Genomics and Bioinformatics `**
 
 > *"From clinical biology to computational genomics: I ask the same questions, with new tools. Data quality is my first commitment."*
 
