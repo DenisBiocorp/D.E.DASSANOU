@@ -81,7 +81,10 @@ Average: **5/5** (5 point grading system)
 **Research (ongoing)**: Study of the association between the rs1799945 and rs1800562 polymorphisms of the HFE gene and gastric cancer risk
 **Main objective**: To assess the link between HFE gene polymorphisms and gastric cancer risk in the Republic of Bashkortostan
 Genotyping, population genetics, statistical association analysis and stratification, literature review, and article writing.
-Development under R of an SNP-phenotype analysis pipeline
+Development under R of an SNP-phenotype analysis pipeline.   
+
+
+
 | **Field** | Subjects |
 |---|---|
 | **Genomics** | Human Genomics, Epigenomics, Neurogenetics, Pharmacogenetics, Oncogenetics, Mitochondrial Genetics, Orphan Diseases, Genome Editing |
