@@ -8,14 +8,14 @@
 
 ## 🧬 About Me
 
-I am a **clinical biologist** (Bachelor's degree in Medical and Biological Analysis, hospital experience) transitioning into **genomics and bioinformatics**. My hands-on lab background taught me diagnostic rigor; my current training teaches me how to analyze genomic data using computational tools. Beyond formal coursework, I actively acquire new skills through online platforms (France Université Numérique, Mérieux Foundation, Coursera), open-source tools, and hands-on projects. I believe in learning by doing: every tool in my stack was first explored through personal practice and troubleshooting. **This portfolio showcases my skills, expertise, and areas of interest.**
+Holder of a Bachelor's degree in Medical and Biological Analyses and currently in the second year of a Master's in Genomics and Bioinformatics, I have a background combining experimental biology and computational analysis. My experience in a medical biology laboratory, complemented by training in genomics, has enabled me to develop skills in molecular biology, genomic data analysis, and bioinformatics. I am particularly interested in the biology of multifactorial diseases, biological data analysis, and the study of biological networks.Beyond formal coursework, I actively acquire new skills through online platforms (France Université Numérique, Mérieux Foundation, Coursera), open-source tools, and hands-on projects. I believe in learning by doing: every tool in my stack was first explored through personal practice and troubleshooting. **This portfolio showcases my skills, expertise, and areas of interest.**
 
- **Goal**: To join a research team or medical genetics laboratory as a bioinformatics engineer, and pursue a PhD in advanced Bioinformatics.  
+ **Goal**: To join a research team or genetics laboratory as a bioinformatics engineer, and pursue a PhD in advanced Bioinformatics.  
 
 **Interests**   
 
 
-GWAS | Cancer Genomics |  AI for Omics Technologies | Clinical Genomics  | NGS Pipelines | Structural Bioinformatic | Teaching
+Multifactorial diseases| AI for Omics Technologies | NGS Pipelines | Structural Bioinformatic | Teaching
 
 ---
 
