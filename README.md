@@ -112,23 +112,24 @@ Grammar, Vocabulary, Phonetics, Syntax, Conversation, Academic Writing, Reading 
 ### 2018 – 2021 | Bachelor in Medical and Biological Analysis
 **ESTBA / University of Lomé** 
 
-**Medical Biology:** Hemostasis, Immunology, Bacteriology, Virology, Mycology, Parasitology, Serology, Clinical Biochemistry, Toxicology, Molecular Biology  
-**Techniques:** Spectrophotometry, ELISA, PCR, Electrophoresis, Microbial Cultures, Coagulation, Immunohematology  
-**Quality:** Quality Management, Quality Control, Biosecurity, ISO Standards, Good Laboratory Practices  
-**Transversal:** Data Analysis, Documentary Research, Medical English, Teamwork
+Average: 14.73/20
+
+
+Ranking: **2nd out of 135 students**
 
 
 
-### 2016 – 2017 | Baccalaureate Part 2 – Série D
-**Lycée de Tokoin I**
+| **Field** | Subjects |
+|---|---|
+| **Medical Biology**|  Hemostasis, Immunology, Bacteriology, Virology, Mycology, Parasitology, Serology, Clinical Biochemistry, Toxicology, Molecular Biology | 
+| **Techniques**| Spectrophotometry, ELISA, PCR, Electrophoresis, Microbial Cultures, Coagulation, Immunohematology  |
+|**Mathematics**| Functions, Probability, Statistics, Differential Equations, Logarithmic and reciprocal functions |
+|**Physics**| Mechanics, Electricity, Optics, Waves, Nuclear Energy, Radioactivity, Electrical Circuits, RLC Circuits, Resonance|
+|**Chemistry**| Acid-Base Chemistry, Oxidation-Reduction, Organic Chemistry, Esterification, Electrochemistry
+| **Quality**|  Quality Management, Quality Control, Biosecurity, ISO Standards, Good Laboratory Practices  |
+| **Transversal**| Data Analysis, Documentary Research, Medical English, Teamwork|
 
-**Mathematics:** Functions, Geometry, Complex Numbers, Probability, Statistics, Differential Equations, Logarithmic Functions  
-**Physics:** Mechanics, Electricity, Optics, Waves, Nuclear Energy, Radioactivity, Electrical Circuits, RLC Circuits, Resonance  
-**Chemistry:** Acid-Base Chemistry, Oxidation-Reduction, Organic Chemistry, Esterification, Electrochemistry  
-**Life and Earth Sciences (SVT):** Genetics (Mendelian Inheritance, Test-cross), Immunology, Ecology, Geology, Cellular Biology, Heredity, CFTR Protein, Mucoviscidosis  
-**General Subjects:** French, Philosophy, History-Geography, English
 
----
 
 
 ### 🏆Certified Trainings
