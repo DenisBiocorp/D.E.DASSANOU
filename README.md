@@ -74,11 +74,22 @@ Multifactorial diseases| AI for Omics Technologies | NGS Pipelines | Structural 
 ### 2025 – 2027 | Master's in Genomics and Bioinformatics *(in progress)*
 **University of Science and Technology of Ufa** 
 
-**Genomics:** Human Genomics, Epigenomics, Neurogenetics, Pharmacogenetics, Oncogenetics, Mitochondrial Genetics, Orphan Diseases, Genome Editing  
-**Bioinformatics:** Genomic Data Analysis, Artificial Intelligence, Programming, Data Analysis  
-**Research:** Research Methodology, Scientific Writing, Project Management, Interdisciplinary Collaboration  
-**Molecular Biology:** Cell Biology, Macromolecule Structure, Molecular Biology of the Cell, Gene Expression, Regulation Mechanisms  
-**Clinical Genetics:** Medical Genetic Counseling, Personalized Medicine, Genetic Epidemiology, Ethical Considerations
+
+Average: **5/5** (5 point grading system)
+
+
+**Research (ongoing)**: Study of the association between the rs1799945 and rs1800562 polymorphisms of the HFE gene and gastric cancer risk
+**Main objective**: To assess the link between HFE gene polymorphisms and gastric cancer risk in the Republic of Bashkortostan
+Genotyping, population genetics, statistical association analysis and stratification, literature review, and article writing.
+Development under R of an SNP-phenotype analysis pipeline
+|**Field**|Subjects|
+|---|---|
+|**Genomics:** |Human Genomics, Epigenomics, Neurogenetics, Pharmacogenetics, Oncogenetics, Mitochondrial Genetics, Orphan Diseases, Genome Editing  |
+|**Bioinformatics:**| Genomic Data Analysis, Artificial Intelligence, Programming, Data Analysis  |
+|**Research:**| Research Methodology, Scientific Writing, Project Management, Interdisciplinary Collaboration|  
+|**Molecular Biology:** |Cell Biology, Macromolecule Structure, Molecular Biology of the Cell, Gene Expression, Regulation Mechanisms|  
+|**Clinical Genetics:**| Medical Genetic Counseling, Personalized Medicine, Genetic Epidemiology, Ethical Considerations|
+
 
 
 
