@@ -124,8 +124,8 @@ Ranking: **2nd out of 135 students**
 | **Medical Biology**|  Hemostasis, Immunology, Bacteriology, Virology, Mycology, Parasitology, Serology, Clinical Biochemistry, Toxicology, Molecular Biology | 
 | **Techniques**| Spectrophotometry, ELISA, PCR, Electrophoresis, Microbial Cultures, Coagulation, Immunohematology  |
 |**Mathematics**| Functions, Probability, Statistics, Differential Equations, Logarithmic and reciprocal functions |
-|**Physics**| Mechanics, Electricity, Optics, Waves, Nuclear Energy, Radioactivity, Electrical Circuits, RLC Circuits, Resonance|
-|**Chemistry**| Acid-Base Chemistry, Oxidation-Reduction, Organic Chemistry, Esterification, Electrochemistry
+|**Physics**| Mechanics, Electricity, Optics, Waves,Radioactivity, Electrical Circuits|
+|**Chemistry**| Acid-Base Chemistry, Oxidation-Reduction, Organic Chemistry, Electrochemistry, Biochemistry|
 | **Quality**|  Quality Management, Quality Control, Biosecurity, ISO Standards, Good Laboratory Practices  |
 | **Transversal**| Data Analysis, Documentary Research, Medical English, Teamwork|
 
